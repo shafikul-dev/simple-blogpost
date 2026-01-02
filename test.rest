@@ -1,0 +1,19 @@
+### Create Blog (Correct)
+POST http://localhost:5000/api/blogs
+Content-Type: application/json
+
+{   "content": "This is the content of my first blog post.",
+  "title": "My First Blog",
+  "author": "John Doe"
+  
+}
+
+
+### GET blog by id
+
+GET http://localhost:5000/api/blogs/1
+
+
+### GET blog by id
+
+GET http://localhost:5000/api/blogs
